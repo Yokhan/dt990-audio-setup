@@ -1,0 +1,7 @@
+# Do not commit downloaded binary installers or temporary test wavs
+downloads/
+*.exe
+*.msi
+*.wav
+*.tmp
+*.log

@@ -1,0 +1,24 @@
+[General]
+Description=MAIN: Wide open DT 990 stage, deep clean sub-bass, zero boxiness, surgical 5.9/8.3 kHz de-harsh (UR22C optimized)
+PreAmp=-3.5
+[Speakers]
+SpeakerId0=0
+SpeakerTargets0=all
+SpeakerName0=All
+[Frequencies]
+Frequency1=80
+Frequency2=175
+Frequency3=5900
+Frequency4=8300
+[Qualities]
+Quality1=0.71
+Quality2=1.00
+Quality3=4.50
+Quality4=5.50
+[Gains]
+Gain1=3.5
+Gain2=-1.5
+Gain3=-2.5
+Gain4=-4.0
+[Filters]
+Filter1=14

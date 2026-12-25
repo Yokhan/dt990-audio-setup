@@ -1,0 +1,24 @@
+[General]
+Description=Wide open DT 990 stage + juicy sub-bass (~AIMP TrueBass 0.25-0.30 built into system EQ for AIMP & YouTube)
+PreAmp=-5.5
+[Speakers]
+SpeakerId0=0
+SpeakerTargets0=all
+SpeakerName0=All
+[Frequencies]
+Frequency1=90
+Frequency2=180
+Frequency3=5900
+Frequency4=8300
+[Qualities]
+Quality1=0.71
+Quality2=1.00
+Quality3=4.50
+Quality4=5.50
+[Gains]
+Gain1=5.5
+Gain2=-1.8
+Gain3=-2.5
+Gain4=-4.0
+[Filters]
+Filter1=14
